@@ -1,5 +1,13 @@
 # Changelog
 
+### v2.10.45 (2026-11-30)
+
+**Other changes**:
+
+- chore: lint (● [fb63c98](https://github.com/corejslib/playwright/commit/fb63c98); 👬 zdm)
+
+Compare with the previous release: [v2.10.44...v2.10.45](https://github.com/corejslib/playwright/compare/v2.10.44...v2.10.45)
+
 ### v2.10.44 (2026-11-16)
 
 **Other changes:**
